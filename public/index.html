@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebSearch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Home / Search landing page -->
+  <div id="home-page" class="home-page">
+    <div class="home-logo">WebSearch</div>
+    <div class="home-search-box">
+      <div class="search-input-wrapper">
+        <span class="search-icon">&#128269;</span>
+        <input
+          id="home-input"
+          type="text"
+          class="search-input"
+          placeholder="Search the web"
+          autocomplete="off"
+          aria-label="Search"
+        />
+      </div>
+      <div class="home-buttons">
+        <button class="btn-search" onclick="doSearch()">Search</button>
+        <button class="btn-lucky" onclick="doLucky()">I'm Feeling Lucky</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results page (hidden initially) -->
+  <div id="results-page" class="results-page hidden">
+    <header class="results-header">
+      <span class="header-logo" onclick="goHome()">WebSearch</span>
+      <div class="header-search-box">
+        <div class="search-input-wrapper">
+          <span class="search-icon">&#128269;</span>
+          <input
+            id="results-input"
+            type="text"
+            class="search-input"
+            autocomplete="off"
+            aria-label="Search"
+          />
+        </div>
+        <button class="header-search-btn" onclick="doSearch()">Search</button>
+      </div>
+    </header>
+
+    <main class="results-main">
+      <div id="results-meta" class="results-meta"></div>
+      <div id="results-container" class="results-container"></div>
+      <div id="pagination" class="pagination"></div>
+    </main>
+  </div>
+
+  <!-- Loading overlay -->
+  <div id="loading" class="loading hidden">
+    <div class="spinner"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
